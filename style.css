@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e46767; 
+    background-image: url("img/fondo.jpg");
+    background-size: cover;
+}
+
+#encabezado {
+    background-color: #d85959;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#menu {
+    background-color: #333;
+}
+
+#menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#menu ul li {
+    display: inline-block;
+}
+
+#menu ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: inline-block;
+}
+
+#menu ul li a:hover {
+    background-color: #ff9800;
+}
+
+.areaPrincipal {
+    background-color: rgba(255,255,255,0.9);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#datos {
+    min-height: 400px;
+}
+
+.producto {
+    margin-bottom: 20px;
+}
+
+.piePagina {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
